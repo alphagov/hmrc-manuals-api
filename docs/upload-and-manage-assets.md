@@ -1,6 +1,3 @@
-# [DRAFT]
-Last updated: 03/09/2026
-
 # Managing assets
 
 The assets endpoints allow clients to upload, update, replace, publish and retrieve assets associated with HMRC manuals.

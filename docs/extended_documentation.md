@@ -1,4 +1,4 @@
-# HMRC Manuals API - Extended Documentation
+# Managing manuals
 
 This app provides URLs for pushing HMRC manuals to the GOV.UK Publishing API.
 
